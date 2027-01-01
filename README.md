@@ -2,7 +2,6 @@
 
 Cars are built at 4 plants in Gujarat and Haryana but sold across India. This project works out which plant should supply which state, and whether to send cars by road or rail.
 
-**Individual project, Quantitative Methods II, IIM Jammu.**
 
 ## Result
 | Network | Yearly freight cost in the model |
